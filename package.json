@@ -1,0 +1,22 @@
+{
+  "name": "velo-backend-pm2",
+  "version": "1.0.0",
+  "description": "PM2 ecosystem configuration for Velo Backend",
+  "main": "ecosystem.config.js",
+  "scripts": {
+    "start": "pm2 start ecosystem.config.js",
+    "stop": "pm2 stop ecosystem.config.js",
+    "restart": "pm2 restart ecosystem.config.js",
+    "reload": "pm2 reload ecosystem.config.js",
+    "delete": "pm2 delete ecosystem.config.js",
+    "logs": "pm2 logs velobackend",
+    "status": "pm2 status"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {},
+  "keywords": ["pm2", "ecosystem", "velo", "backend"],
+  "author": "",
+  "license": "ISC"
+}

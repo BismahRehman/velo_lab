@@ -1,0 +1,118 @@
+# Git files
+.git
+.gitignore
+.gitattributes
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Testing
+tests/
+test_*.py
+*_test.py
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Documentation
+docs/
+README.md
+*.md
+
+# Examples
+examples/
+
+# Data files (Excel, CSV, etc.)
+*.csv
+*.json
+
+# Node.js (not needed in Python container)
+node_modules/
+package.json
+package-lock.json
+npm-debug.log
+yarn-error.log
+
+# Environment and config files
+.env
+.env.local
+.env.*.local
+*.env
+
+# Docker files
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+.circleci/
+
+# Logs
+logs/
+*.log
+log/
+
+# PM2 config (not needed in container)
+ecosystem.config.js
+
+# Shell scripts (local use)
+*.sh
+
+# OS files
+Thumbs.db
+.DS_Store
+*.bak
+*.tmp
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# CatBoost info
+catboost_info/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Backup files
+backup/
+*.backup
+

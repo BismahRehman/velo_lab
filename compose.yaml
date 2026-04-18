@@ -1,0 +1,38 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: postgres_db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: mypassword
+      POSTGRES_DB: velo-lab
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U postgres" ]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    env_file:
+      - .env
+    build: .
+    container_name: ecs_task_runner
+    depends_on:
+      db:
+        condition: service_healthy # Wait until Postgres is actually ready
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://postgres:1234@localhost:5432/velo-lab
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - .:/app
+      - /app/.venv
+    # Optional: If you want to keep the container running to debug
+    # tty: true
+
+volumes:
+  postgres_data:

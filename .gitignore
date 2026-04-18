@@ -1,0 +1,12 @@
+.env
+.venv/
+env/
+venv/
+__pycache__
+catboost_info/
+logs/
+*.log
+
+STRIPE_SETUP_AND_TESTING_GUIDE.md
+
+Top Tickers.xlsx
